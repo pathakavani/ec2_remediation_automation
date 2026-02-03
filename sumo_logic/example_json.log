@@ -1,0 +1,8 @@
+# This is an example json file. In the sumo query, we fetch the `path` and `response_time_ms` attributes.
+
+{
+  "path": "/api/data",
+  "method": "GET",
+  "status": 200,
+  "response_time_ms": 3421
+}
